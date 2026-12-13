@@ -65,9 +65,3 @@ These workbooks are portfolio demonstrations. The data is sample data. They are 
 - Download the workbooks and open them in Excel.
 - Review the formulas, conditional formatting, and data validation rules.
 - Use the screenshots in the `screenshots/` folder for a quick visual overview.
-
-## About the Author
-
-**Milton Wani** is a governance, risk, and controls professional based in Montreal, with a portfolio of credit risk, model risk, and AI governance artifacts. He holds a Masters of Public Administration and a Diploma in Public Accountancy, and is a CompTIA Security+ certification holder.
-
-[LinkedIn] | [GitHub] | [Portfolio]
